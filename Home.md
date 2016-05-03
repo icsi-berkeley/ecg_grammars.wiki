@@ -1,0 +1,1 @@
+This wiki is intended to give an overview of Embodied Construction Grammar ([Bergen&Chang, 2003](http://www1.icsi.berkeley.edu/~nchang/pubs/ecg.pdf); [Feldman,Dodge, & Bryant 2009](http://www1.icsi.berkeley.edu/~jbryant/FeldmanDodgeBryantOxford.pdf)). 
