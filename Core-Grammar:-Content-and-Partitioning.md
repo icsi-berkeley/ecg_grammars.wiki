@@ -65,3 +65,18 @@ Currently, the active-transitives package has a nice range of semantic coverage:
 `he built the house`  
 `he picked up the box`  
 `he gave the box to the man`  
+
+### Passive Transitive Constructions
+
+The [passive transitive constructions](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-passive-transitive.grm) are partitioned in the _passive-transitives_ package. In addition to importing the "neutral" transitives package, they also import the _auxiliaries_ package. 
+
+The [general PassiveTransitive construction](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-passive-transitive.grm#L22-39) defines the high-level bindings between grammatical constituents and arguments. Then, specific constructions, like [PassiveTransitivePerception](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-passive-transitive.grm#51-52), compose the "neutral" semantic construction with the high-level grammatical construction.
+
+Includes:
+`the box was seen by the man`  
+`the box was painted (by the man)`  
+`the box was moved (by the man)`  
+`the box was pushed into the room (by the man)`  
+`the house was built (by the man)`  
+`the box was picked up (by the man)`  
+`the box was given to him (by the man)`  
