@@ -7,7 +7,7 @@ _Contact: For questions, contact <seantrott@icsi.berkeley.edu>_
     * [Verbs and VP Constructions](#vp-constructions)
     * [Modification](#modification)
     * [Prepositional Phrases](#prepositional-phrases)
-* [Specific Phenomena](#specific-phenomena 
+* [Specific Phenomena](#specific-phenomena)
     * [Copulas](#copulas)
     * [Intransitive Constructions](#intransitive-constructions)
     * [Transitive Constructions](#transitive-constructions)
