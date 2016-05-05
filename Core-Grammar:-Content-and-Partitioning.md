@@ -150,7 +150,7 @@ Adjectives are joined with nouns using a [Kernel-Adjective construction](https:/
 
 In ECG, [prepositional phrases](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/prepositions/pp.grm) are defined and organized semantically. The high-level [PP construction](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/prepositions/pp.grm#L3-8) defines a PP as containing a preposition and an NP, but does not impose any particular semantics. More specific PPs inherit from this general PP, and form a lattice structure.
 
-For example, we have defined a general `SpatialPP`, which is further divided into notions of a `Locative-PP`...\
+For example, we have defined a general `SpatialPP`, which is further divided into notions of a `Locative-PP`...
 
 `near the house`  
 `in the room`  
@@ -164,7 +164,7 @@ For example, we have defined a general `SpatialPP`, which is further divided int
 
 Spatial-PPs have a meaning of _TrajectorLandmark_, which is a high-level concept in cognitive linguistics. More specific PPs, like a Path-PP, uses the _SPG_ schema (Source-Path-Goal). 
 
-Other PPs we have defined include an _InstrumentPP_, _AccompanimentPP_, and _TemporalPP_, all of which are defined as _AdjunctPPs_ (see #adjunct-vp), but which have different semantics.
+Other PPs we have defined include an _InstrumentPP_, _AccompanimentPP_, and _TemporalPP_, all of which are defined as _AdjunctPPs_ (see [adjunct vp](#adjunct-vp)), but which have different semantics.
 
 **Prepositions**
 
