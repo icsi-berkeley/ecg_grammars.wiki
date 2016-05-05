@@ -320,7 +320,7 @@ These constructions were originally defined with the Agent/Event distinction in 
 `his moving caused the crisis`  
 `the storm prevented John from moving`  
 
-**Note**: Our treatment of ForceDynamics is not complete, and likely requires more complex semantics (though the constructions are mostly implemented). 
+**Note**: Our treatment of Force-Dynamics is not complete, and likely requires more complex semantics (though the constructions are mostly implemented). 
 
 ## Catenatives
 
