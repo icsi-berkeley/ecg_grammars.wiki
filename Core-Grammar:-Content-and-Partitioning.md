@@ -128,7 +128,7 @@ The only source of potential confusion is that modals, as opposed to auxiliaries
 
 `He cannot push the box.`
 
-## Communication/Mental Verbs:
+## Communication/Mental Argument Structure:
 
 We’ve also implemented a [_mental_ argument structure package](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-mental.grm), which uses the Communication and Thought schemas. Importantly, we added a “media” role to Communication. The argument structure varies from Intransitive to Ditransitive (and thus imports both of those packages), and the sentences we can analyze include:
 
@@ -137,4 +137,16 @@ We’ve also implemented a [_mental_ argument structure package](https://github.
 `John told Mary that the box was big.`  
 `John told Mary a story.`  
 
+## Control Argument Structure
+
+These constructions are included in the _control_ package. 
+
+### Subject Control
+
+Currently, [this package](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-control.grm) only contains subject-control argument structure, and only one constructional pattern for this type. Object-control argument structure (he caused John to move) is included within the explicit-causation package, though these could be reordered. Subject-control uses the same protagonist for the event-process and the embedded process. These sentences include:
+
+`John tried to move.`  
+`John tried moving.`  
+`John wanted to push the box into the room.`  
+`John intended to give Mary the ball.`  
 
