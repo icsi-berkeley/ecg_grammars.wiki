@@ -13,7 +13,7 @@ _Contact: For questions, contact <seantrott@icsi.berkeley.edu>_
     * [Auxiliaries](#auxiliaries)
     * [Modals](#modals)
     * [Gerunds](#gerunds)
-    * [Adjunct VPs)(#adjunct-vp)
+    * [Adjunct VPs](#adjunct-vp)
 
 ***
 
