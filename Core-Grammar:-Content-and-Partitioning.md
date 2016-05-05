@@ -5,6 +5,9 @@
     * [Intransitive Constructions](#intransitive-constructions)
     * [Transitive Constructions](#transitive-constructions)
     * [Ditransitive constructions](#ditransitive-constructions)
+    * [Negation](#negation)
+    * [Mental Argument Structure](#mental-argument-structure)
+    * [Control Argument Structure](#control-argument-structure)
 
 ***
 
@@ -136,7 +139,7 @@ The only source of potential confusion is that modals, as opposed to auxiliaries
 
 `He cannot push the box.`
 
-## Communication/Mental Argument Structure:
+## Mental Argument Structure
 
 We’ve also implemented a [_mental_ argument structure package](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-mental.grm), which uses the Communication and Thought schemas. Importantly, we added a “media” role to Communication. The argument structure varies from Intransitive to Ditransitive (and thus imports both of those packages), and the sentences we can analyze include:
 
