@@ -97,6 +97,25 @@ We are also experimenting with [high-level transitive constructions](https://git
 
 These are contained in the _transitiveTest_ package.
 
+## Ditransitive Constructions
+
+The [Ditransitive construction](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-ditransitive.grm) is defined in the _ditransitive_ package.
+
+This package is imported in the “mental” package (since one of the communication variants relies on the ditransitive construction). More generally, there is a “Central ditransitive” construction which deals with Object Transfer, such as:
+
+`He gave Mary the box.`
+
+There is also a “Cause_motion’ ditransitive construction (added from base), which restricts the verb’s meaning to be “cause_motion”, and binds the “theme” in object transfer to the “affected Entity”:
+
+`He tossed John the ball.`  
+`He threw Sally the bat.`  
+
+Finally, there is a “Creation” ditransitive construction, which maps the NP1 onto the intended_recipient:
+
+`He built Mary the house.`
+
+For this last one, it’s possible we want to use a similar construction as the “cause_motion” ditransitive, but it’s not clear that an actual Object Transfer takes place.
+
 ## Negation
 
 In general, negation is usually encoded in p-features, unless it’s clearly negating some other schema, e.g. Modification (“the not red box”). By relegating negation to be a binary value (yes or no) in p-features, we suggest that the real “meaning” of the negation is application-dependent and will emerge in the simulation/solver. In many cases, the grammar/language has no way of determining the scope of the negation, particularly in auxiliary negation:
@@ -117,3 +136,5 @@ We’ve also implemented a [_mental_ argument structure package](https://github.
 `John said that the box was big.`  
 `John told Mary that the box was big.`  
 `John told Mary a story.`  
+
+
