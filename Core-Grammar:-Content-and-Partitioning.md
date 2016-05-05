@@ -4,7 +4,7 @@ _Contact: For questions, contact <seantrott@icsi.berkeley.edu>_
 * [Packages](#packages)
     * [Nominal Constructions](#nominal-constructions)
     * [Verbs and VP Constructions](#vp-constructions)
-    * [Properties](#properties)
+    * [Modification](#modification)
     * [Copulas](#copulas)
     * [Intransitive Constructions](#intransitive-constructions)
     * [Transitive Constructions](#transitive-constructions)
@@ -122,7 +122,9 @@ The _EventDescriptor.e-features_ role maps onto the _EventFeatures_ schema, whic
 
 The standard [Sentence-With-Subject construction](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/sentence/sentence.grm#27-40) contains an NP subject and a finite VP. The subject is mapped onto the _profiledParticipant_ role. Once the VP's evoked _EventDescriptor_ is unified with the Sentence's meaning pole, the role bindings propagate downward, to the specific _eventProcess_ and _profiledProcess_ evoked by the verb. 
 
-## Properties
+## Modification
+
+**Properties/Adjectives**
 
 Discrete properties, such as _red_ in _the red box_, are handled using the _PropertyModifier_ schema, and instantiated in the [PropertyAdjectiveType construction](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/adj/adj.grm#L24-29). The information from this schema is later inverted by the Core Specializer and added to the n-tuple. Similarly, statements like the box is red encode the property information as part of the “state” or predication. 
 
@@ -134,6 +136,10 @@ Examples:
 `the big red box`  
 
 Adjectives are joined with nouns using a [Kernel-Adjective construction](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/nominal/nominal-kernel.grm#L16-34), and are used as predication in a sentence like _the box is red_ in the [CopularVPAdjective construction](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-copula.grm#L65-81).
+
+**Adverbs**
+
+[Adverbials](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/adverb/adverb.grm) also use the Modification schema, but the _modifiedThing_ is a _Process_, as opposed to an _RD_. We have implemented basic _AdverbialVP_ constructions, which combine an Adverb and a VP. The Core Specializer then incorporates the Adverbial information into the resulting n-tuple. 
 
 ## Copulas
 
