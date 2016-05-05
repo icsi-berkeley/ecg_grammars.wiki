@@ -41,7 +41,7 @@ In ECG, [nominal constructions](https://github.com/icsi-berkeley/ecg_grammars/tr
 `scale`  
 `extras`  
 
-### RD Extras
+**RD Extras**
 
 The _RD.extras_ role uses the _RDExtras_ schema, which itself contains several roles:
 
@@ -51,7 +51,7 @@ The _RD.extras_ role uses the _RDExtras_ schema, which itself contains several r
 
 These roles are only filled if an utterances uses constructions that fill them, e.g. "his pushing the box", "2 boxes", or "which box". 
 
-### Extensions
+**Extensions**
 
 The _extensions_ role has not been fully explored, but is intended to allow Nominals to evoke a frame-based meaning, such as you might find in [FrameNet](https://framenet.icsi.berkeley.edu/fndrupal/). This is useful for Nominals with particularly rich or relevant semantics, such as "hammer", which is an _Instrument_, or "house", which is a _Container_ and an _Artifact_.
 
