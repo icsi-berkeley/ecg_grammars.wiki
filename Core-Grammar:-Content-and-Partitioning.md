@@ -202,3 +202,4 @@ Examples:
 `his pushing the box (caused it to move)`  
 `building a house (is difficult)`  
 
+In terms of the semantics, the _EventDescriptor_ evoked by the VP is bound to the _RD.extras.event_ role in the _RD_ schema.
