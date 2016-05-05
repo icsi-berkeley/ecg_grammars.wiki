@@ -13,6 +13,7 @@ _Contact: For questions, contact <seantrott@icsi.berkeley.edu>_
     * [Auxiliaries](#auxiliaries)
     * [Modals](#modals)
     * [Gerunds](#gerunds)
+    * [Adjunct VPs)(#adjunct-vp)
 
 ***
 
@@ -205,3 +206,25 @@ Examples:
 `building a house (is difficult)`  
 
 In terms of the semantics, the _EventDescriptor_ evoked by the VP is bound to the _RD.extras.event_ role in the _RD_ schema.
+
+## Adjunct VP
+
+[These constructions](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/verbal/vp-adjunct.grm) are found in the _adjunct_ package. They attach an adjunct-phrase (usually a PP) to a VP, independent of any particular domain. They are in the adjunct package. So far, we have encoded the following types of adjunct PPs:
+
+Temporal-PP (binds to duration/telicity in _EventFeatures_):  
+`for 2 hours`
+`in 2 hours` 
+
+Accompaniment-PP (action is performed with Y):  
+`did X with Y `
+
+Instrument-PP: (using Y)
+`did X with Y`
+
+Locative-VP (binds to _place_ role in _EventFeatures_: 
+`did X in Y`
+
+These do introduce the general notion of attachment ambiguity, some of which can be handled in the grammar, and some of which must be handled downstream. 
+
+Another issue, for the instrument-PP, is constraining the instrument to be compatible with the action. This can be handled within the grammar, if “Instrument Nouns” are defined to be compatible with a certain set of actions. If necessary, this can be further resolved downstream, probably in the [Specializer](https://github.com/icsi-berkeley/framework_code/wiki/Core-Specializer#resolving-semantic-incompatibilities), since it’s domain-specific. Ideally, a system integrator could specify the appropriate relations between instruments and actions (and other types of relationships) in some sort of table, and the Specializer would then use this table for a compatibility check. (E.g., @hammer is a suitable @instrument for @building, etc.)
+
