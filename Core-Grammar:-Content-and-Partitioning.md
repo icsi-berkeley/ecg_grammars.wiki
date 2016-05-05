@@ -22,6 +22,8 @@ _Contact: For questions, contact <seantrott@icsi.berkeley.edu>_
     * [Gerunds](#gerunds)
     * [Adjunct VPs](#adjunct-vp)
     * [Serial VPs](#serial-vp)
+    * [Conditionals](#Conditionals)
+    * [Metaphor](#Metaphor)
 
 ***
 
@@ -403,3 +405,37 @@ The [Serial VP constructions](https://github.com/icsi-berkeley/ecg_grammars/blob
 `he did X after doing Y`  
 
 These constructions have been built compositionally, so that the individual conjunctions ("then", "before", "after") impose selectional constraints and also the semantic mappings of (X, Y) onto some temporal order. 
+
+## Conditionals
+
+The core grammar has built-in several [conditional constructions](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/sentence/conditional-cxns.grm), which are included in the _conditionals_ package. 
+
+From a cognitive linguistics perspective, conditionals are significant because they involve mental spaces, particularly in the case of counterfactuals and predictions, e.g.:
+
+`if John had painted the house, it would have been blue`  
+`if John paints the house, it will be blue`  
+
+Our implementation of conditional semantics is based on previous work involving ECG and mental spaces ([Mok, Bryant, & Feldman 2004](http://www1.icsi.berkeley.edu/~jbryant/MokBryantFeldmanScanalu2004.pdf)). A _ConditionalStatement_ contains at least a _condition_ or _premise_ ("if X") and a _conclusion_ ("then Y"). This implementation is as general and compositional as possible, so more specific constructions allow the addition of an _alternative_ ("otherwise, Z"), and can impose more constraints on the discourse mood of the _conclusion_ (a prediction, a command, a counterfactual). 
+
+Furthermore, as with our implementation of the [serial VPs](#serial-vp), the conditional conjunctions ("if", "while") are built compositionally, to map different bindings and use different fillers. For example, in the case of a command, "while" suggests that the addressee should execute the command as long as the _condition_ is True (see [temporality](#temporality) below). 
+
+## Temporality 
+
+The notion of temporality surfaces in various grammatical and semantic domains (Processes, States, etc.), and various references to temporality are delineated using the ontology:
+
+`(type temporality)`  
+`(type ongoing sub temporality)`  
+`(type bounded sub temporality)`  
+`(type atemporal sub temporality)`  
+
+_@ongoing_ suggests that a described action or state does not have a defined end-state, and could be happening continuously. This is the case for conjunctions like "while", Present-Participles like "running", or Temporal-Prepositions like "for". 
+
+_@bounded_ suggests that the action or state does have a defined end-state. This is particularly useful for describing the temporality of [copulas](#copulas), because it also solves the more general problem of information structure, e.g. the difference between the following two sentences:
+
+`the big red box`   
+`the red box is big`  
+
+_@atemporal_ is the inverse of _@bounded_, from the perspective of information structure, and is encoded by the former of the above sentences. The latter is an example of _@bounded_ temporality. 
+
+
+## Metaphor
