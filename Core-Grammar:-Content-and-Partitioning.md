@@ -60,6 +60,18 @@ The _extensions_ role has not been fully explored, but is intended to allow Nomi
 
 The [Kernel constructions](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/nominal/nominal-kernel.grm) enumerate a number of constructional patterns in which Nominals can be joined with other parts of speech, such as Adjectives and Prepositional Phrases.
 
+**Types**
+
+A major development in the ECG 2.0 Environment is the introduction of types and tokens. The "core" grammar comes with a wide range of [NounTypes](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/nominal/nominal-types.grm) built in, including...
+
+`InstrumentNoun`  
+`SubstanceNoun`  
+`AbstractNoun`  
+
+... and more. 
+
+**LINK TO PAGE ABOUT TOKENS???**
+
 ## VP Constructions
 
 [Verbs and VPs](https://github.com/icsi-berkeley/ecg_grammars/tree/master/core/verbal) in ECG have a meaning of _Process_. _Process_ is a very high-level schema with the following roles:
@@ -78,6 +90,14 @@ The `p-features` role is mapped onto the _ProcessFeatures_ schema, which contain
 `negated`
 
 The `ed` role is mapped onto the _EventDescriptor_ schema (see description on [sentence constructions](#sentence-constructions) below). 
+
+Constructionally, Verbs appear in _Argument Structure_ constructions. Most of this page is devoted to different types of _Argument Structure_ constructions, including [transitive constructions](transitive-constructions), [intransitive constructions](intransitive-constructions), and [ditransitive constructions](ditransitive-constructions).
+
+**Types**
+
+As with Nouns, lexical Verbs have been partitioned into [semantic/syntactic types](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/verbal/verb-lexicalverb.grm). These have a more significant impact on the grammar and SemSpec than the NounTypes, because in our implementation of ECG, Verbs take on richer and more nuanced frame-based meaning than Nouns (which always have a meaning of _RD_). 
+
+The [Process schema lattice](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/schemas-core/schemas-process.grm) is quite complex, and includes semantics ranging from _MotionPath_ to _CauseHarm_ and _Perception_.
 
 ## Sentence Constructions
 
