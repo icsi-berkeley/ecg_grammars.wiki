@@ -55,6 +55,10 @@ These roles are only filled if an utterances uses constructions that fill them, 
 
 The _extensions_ role has not been fully explored, but is intended to allow Nominals to evoke a frame-based meaning, such as you might find in [FrameNet](https://framenet.icsi.berkeley.edu/fndrupal/). This is useful for Nominals with particularly rich or relevant semantics, such as "hammer", which is an _Instrument_, or "house", which is a _Container_ and an _Artifact_.
 
+**Kernels**
+
+The [Kernel constructions](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/nominal/nominal-kernel.grm) enumerate a number of constructional patterns in which Nominals can be joined with other parts of speech, such as Adjectives and Prepositional Phrases.
+
 ## Properties
 
 Discrete properties, such as _red_ in _the red box_, are handled using the _PropertyModifier_ schema, and instantiated in the [PropertyAdjectiveType construction](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/adj/adj.grm#L24-29). The information from this schema is later inverted by the Core Specializer and added to the n-tuple. Similarly, statements like the box is red encode the property information as part of the “state” or predication. 
