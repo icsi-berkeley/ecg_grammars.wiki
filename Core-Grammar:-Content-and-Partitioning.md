@@ -8,6 +8,9 @@
     * [Negation](#negation)
     * [Mental Argument Structure](#mental-argument-structure)
     * [Control Argument Structure](#control-argument-structure)
+    * [Auxiliaries](#auxiliaries)
+    * [Modals](#modals)
+    * [Gerunds](#gerunds)
 
 ***
 
@@ -190,4 +193,12 @@ Will:
 
 Modals have a meaning of _EventFeatures_. Unlike auxiliaries, which modify a _Process_, modals modify an _EventDescriptor_, and thus unify with the _EventDescriptor.e-features_ role. 
 
+## Gerunds
+
+The [gerund constructions](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/verbal/vp-gerund.grm) are found in the _gerunds_ package. This package is mostly self-contained, but can be imported into other packages. Gerunds allow VPs with a _PresentParticiple_ verbform to be used as NPs.
+
+Examples:
+
+`his pushing the box (caused it to move)`  
+`building a house (is difficult)`  
 
