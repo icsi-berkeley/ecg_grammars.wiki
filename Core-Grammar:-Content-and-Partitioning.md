@@ -218,10 +218,10 @@ Temporal-PP (binds to duration/telicity in _EventFeatures_):
 Accompaniment-PP (action is performed with Y):  
 `did X with Y `
 
-Instrument-PP: (using Y)
+Instrument-PP(using Y):  
 `did X with Y`
 
-Locative-VP (binds to _place_ role in _EventFeatures_: 
+Locative-VP (binds to _place_ role in _EventFeatures_):   
 `did X in Y`
 
 These do introduce the general notion of attachment ambiguity, some of which can be handled in the grammar, and some of which must be handled downstream. 
