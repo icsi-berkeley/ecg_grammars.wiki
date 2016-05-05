@@ -475,3 +475,7 @@ Using just the aforementioned _MetaphoricalRD_ approach, we would reconstrue the
 However, the Modification approach allows us to reconstrue source-domain Adjectives in terms of the target, which would identify the more salient _Importance is Size_ metaphor:
 
 `the big[Importance-Is-Size] idea`
+
+**Events**
+
+There has also been some experimentation with metaphorical events, but we have not developed anything concrete yet. Usually, the verb or "Process" is from the source domain, so it works fine to simply reconstrue an NP[Object] or NP[Subject] metaphorically, but more consideration is needed on this issue.
