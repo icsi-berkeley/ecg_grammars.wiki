@@ -93,7 +93,7 @@ Includes:
 
 ### High-level Transitive Constructions
 
-We are also experimenting with [high-level transitive constructions](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-transitiveTest.grm), which wouldn't require different argument structure constructions for each semantic domain. Instead, the high-level construction has a meaning of _TransitiveAction_, and verbs (such as _build_), have meanings (such as _Creation_) that inherit from _TransitiveAction_. This reduces the proliferation of argument structure constructions, and the schema inheritance allows the role bindings to propagate correctly. 
+We are also experimenting with [high-level transitive constructions](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-transitiveTest.grm), which wouldn't require different argument structure constructions for each semantic domain. Instead, the high-level construction has a meaning of _TransitiveAction_, and verbs (such as _build_), have meanings (such as _Creation_) that inherit from _TransitiveAction_. This reduces the proliferation of argument structure constructions, and the schema inheritance allows the role bindings to propagate correctly (using the _agent_ and _patient_ dichotomy). 
 
 These are contained in the _transitiveTest_ package.
 
