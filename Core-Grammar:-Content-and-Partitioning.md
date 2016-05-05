@@ -446,7 +446,7 @@ We do not claim to have solved the general problem of metaphor analysis and infe
 
 We define a high-level [MetaphorSchema](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/metaphor/metaphor-schemas.grm#L51-55), which just a metaphor name, a role for the source, and a role for the target. Theoretically, this could be used to enumerate role mappings between the source and target domains, but most of our implementation has focused on reconstruing a target (such as an RD/Noun) in terms of the source. For example, the [InstitutionAsPerson metaphor](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/metaphor/metaphor-schemas.grm#L97-102) maps an _@institution_ onto the _@person_ value, and the [StatesAreLocations metaphor](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/metaphor/metaphor-schemas.grm#L104-109) maps an _@abstractState_ onto the _@location_ value.
 
-** Metaphorical RDs 
+**Metaphorical RDs**
 
 These high-level _MetaphorSchemas_ can then be evoked by a [MetaphoricalRD](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/metaphor/metaphor-nominal.grm#L21-28), which is used in the [MetaphoricalNominal construction](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/metaphor/metaphor-nominal.grm#31-48). 
 
@@ -462,7 +462,7 @@ Using the aforementioned _InstitutionAsPerson_ metaphor and the _StatesAreLocati
 
 `the man stumbled into the room`
 
-** Modification
+**Modification**
 
 We have also implemented a version of [metaphorical modification](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/metaphor/metaphor-modification.grm). In some ways, this works as the inverse of the _MetaphoricalRD_, and is still very much in development. Consider the following phrase:
 
