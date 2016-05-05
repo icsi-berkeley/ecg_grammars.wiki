@@ -212,8 +212,8 @@ In terms of the semantics, the _EventDescriptor_ evoked by the VP is bound to th
 [These constructions](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/verbal/vp-adjunct.grm) are found in the _adjunct_ package. They attach an adjunct-phrase (usually a PP) to a VP, independent of any particular domain. They are in the adjunct package. So far, we have encoded the following types of adjunct PPs:
 
 Temporal-PP (binds to duration/telicity in _EventFeatures_):  
-`for 2 hours`
-`in 2 hours` 
+`did X for 2 hours`  
+`did X in 2 hours`  
 
 Accompaniment-PP (action is performed with Y):  
 `did X with Y `
