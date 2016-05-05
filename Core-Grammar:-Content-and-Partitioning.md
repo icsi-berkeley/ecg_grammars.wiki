@@ -3,6 +3,7 @@ _Contact: For questions, contact <seantrott@icsi.berkeley.edu>_
 * [Overview](#overview)
 * [Packages](#packages)
     * [Nominal Constructions](#nominal-constructions)
+    * [Verbs and VP Constructions](#vp-constructions
     * [Properties](#properties)
     * [Copulas](#copulas)
     * [Intransitive Constructions](#intransitive-constructions)
@@ -58,6 +59,48 @@ The _extensions_ role has not been fully explored, but is intended to allow Nomi
 **Kernels**
 
 The [Kernel constructions](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/nominal/nominal-kernel.grm) enumerate a number of constructional patterns in which Nominals can be joined with other parts of speech, such as Adjectives and Prepositional Phrases.
+
+## VP Constructions
+
+[Verbs and VPs](https://github.com/icsi-berkeley/ecg_grammars/tree/master/core/verbal) in ECG have a meaning of _Process_. _Process_ is a very high-level schema with the following roles:
+
+`protagonist`  
+`actionary`  
+`p-features`
+`ed`
+
+The `p-features` role is mapped onto the _ProcessFeatures_ schema, which contains grammatical information such as:  
+`tense`  
+`perfect`  
+`progressive`  
+`temporality`  
+`voice`  
+`negated`
+
+The `ed` role is mapped onto the _EventDescriptor_ schema (see description on [sentence constructions](#sentence-constructions) below). 
+
+## Sentence Constructions
+
+[Sentences](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/sentence/sentence.grm) in ECG have a meaning of _EventDescriptor_. An _EventDescriptor_ contains the following roles:
+
+`eventProcess`  
+`profiledProcess`   
+`profiledParticipant`   
+`e-features`   
+`eventForm`  
+
+The _EventDescriptor.e-features_ role maps onto the _EventFeatures_ schema, which contains the following roles:
+
+`subord`  
+`telicity`   
+`duration`  
+`time`  
+`tense`  
+`modality`  
+`negated`  
+`place`  
+
+The standard [Sentence-With-Subject construction](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/sentence/sentence.grm#27-40) contains an NP subject and a finite VP. The subject is mapped onto the _profiledParticipant_ role. Once the VP's evoked _EventDescriptor_ is unified with the Sentence's meaning pole, the role bindings propagate downward, to the specific _eventProcess_ and _profiledProcess_ evoked by the verb. 
 
 ## Properties
 
