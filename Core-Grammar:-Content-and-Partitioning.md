@@ -1,4 +1,4 @@
-_Contact: For questions, contact <seantrott at icsi.berkeley.edu>_
+_Contact: For questions, contact <seantrott@icsi.berkeley.edu>_
 
 * [Overview](#overview)
 * [Packages](#packages)
