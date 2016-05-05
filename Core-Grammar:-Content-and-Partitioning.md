@@ -1,4 +1,10 @@
-* [Overview](overview)
+* [Overview](#overview)
+* [Packages](#packages)
+    * [Properties](#properties)
+    * [Copulas](#copulas)
+    * [Intransitive Constructions](#intransitive-constructions)
+    * [Transitive Constructions](#transitive-constructions)
+    * [Ditransitive constructions](#ditransitive-constructions)
 
 ***
 
