@@ -2,4 +2,4 @@ This wiki is intended to give an overview of Embodied Construction Grammar ([Ber
 
 * Overview of Embodied Construction Grammar (Motivations, Formalism)
 * ECG in practice: Grammar Design Principles
-* Core Grammar Documentation and Packages
+* [Core Grammar Documentation and Packages](https://github.com/icsi-berkeley/ecg_grammars/wiki/Core-Grammar:-Content-and-Partitioning)
