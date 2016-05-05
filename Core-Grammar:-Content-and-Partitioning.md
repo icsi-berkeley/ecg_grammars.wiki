@@ -22,7 +22,7 @@ _Contact: For questions, contact <seantrott@icsi.berkeley.edu>_
     * [Gerunds](#gerunds)
     * [Adjunct VPs](#adjunct-vp)
     * [Serial VPs](#serial-vp)
-    * [Conditionals](#Conditionals)
+    * [Conditionals](#conditionals)
     * [Temporality](#temporality)
     * [Metaphor](#Metaphor)
 
