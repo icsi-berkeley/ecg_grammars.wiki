@@ -56,3 +56,12 @@ The [active transitive constructions](https://github.com/icsi-berkeley/ecg_gramm
 Then, more specific constructions subclass both this construction, and the "neutral" semantic construction, which allows the two poles to compose elegantly, as in [ActiveTransitivePerception](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-active-transitive.grm#L56-57).
 
 Currently, the active-transitives package has a nice range of semantic coverage:
+`he saw the box`   
+`he weighed the box`  
+`he entered the room`  
+`he painted the house blue`  
+`he moved the box`  
+`he pushed the box into the room`  
+`he built the house`  
+`he picked up the box`  
+`he gave the box to the man`  
