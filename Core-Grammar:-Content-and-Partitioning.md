@@ -2,9 +2,12 @@ _Contact: For questions, contact <seantrott@icsi.berkeley.edu>_
 
 * [Overview](#overview)
 * [Packages](#packages)
+* [High-level Phenomena](#high-level-phenomena)
     * [Nominal Constructions](#nominal-constructions)
     * [Verbs and VP Constructions](#vp-constructions)
     * [Modification](#modification)
+    * [Prepositional Phrases](#prepositional-phrases)
+* [Specific Phenomena](#specific-phenomena 
     * [Copulas](#copulas)
     * [Intransitive Constructions](#intransitive-constructions)
     * [Transitive Constructions](#transitive-constructions)
@@ -27,6 +30,8 @@ This page describes the content and current state of the ["core" ECG grammar](ht
 # Packages
 
 One valuable tool of the ECG 2.0 Environment is the ability to "package" subsets of grammar - constructions and/or schemas - to build dependency structures, and import into other grammars as needed. This functions much like modules or packages in code. Furthermore, since a grammar's size affects the efficiency of the [ECG Analyzer](https://github.com/icsi-berkeley/framework_code/wiki/Core-Language-Modules#ecg-analyzer), it gives a grammar designer or system integrator more control over the content of the grammar. For example, in a domain involving motion and force application, metaphor and abstract concepts might not be relevant, but in a domain involving inference about economic policies and states ([Narayanan, 1997](http://www1.icsi.berkeley.edu/~snarayan/thesis.pdf)), both packages might be needed.
+
+# High-level Phenomena 
 
 ## Nominal Constructions
 
@@ -140,6 +145,10 @@ Adjectives are joined with nouns using a [Kernel-Adjective construction](https:/
 **Adverbs**
 
 [Adverbials](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/adverb/adverb.grm) also use the Modification schema, but the _modifiedThing_ is a _Process_, as opposed to an _RD_. We have implemented basic _AdverbialVP_ constructions, which combine an Adverb and a VP. The Core Specializer then incorporates the Adverbial information into the resulting n-tuple. 
+
+## Prepositional Phrases
+
+# Specific Phenomena 
 
 ## Copulas
 
