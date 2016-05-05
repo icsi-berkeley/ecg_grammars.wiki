@@ -438,5 +438,40 @@ _@bounded_ suggests that the action or state does have a defined end-state. This
 
 _@atemporal_ is the inverse of _@bounded_, from the perspective of information structure, and is encoded by the former of the above sentences. The latter is an example of _@bounded_ temporality. 
 
-
 ## Metaphor
+
+Another major phenomenon in language is metaphor. Numerous articles and books have been published about Conceptual Metaphor Theory (Lakoff and Johnson, 2003, _Metaphors We Live By_), and other work has attempted to model metaphorical understanding using simulation semantics ([Narayanan, 1997](http://www1.icsi.berkeley.edu/~snarayan/thesis.pdf)).
+
+We do not claim to have solved the general problem of metaphor analysis and inference with [our implementation in ECG](https://github.com/icsi-berkeley/ecg_grammars/tree/master/core/metaphor), but our implementation does allow for the detection and identification of metaphors, based on semantic type constraint violations.
+
+We define a high-level [MetaphorSchema](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/metaphor/metaphor-schemas.grm#L51-55), which just a metaphor name, a role for the source, and a role for the target. Theoretically, this could be used to enumerate role mappings between the source and target domains, but most of our implementation has focused on reconstruing a target (such as an RD/Noun) in terms of the source. For example, the [InstitutionAsPerson metaphor](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/metaphor/metaphor-schemas.grm#L97-102) maps an _@institution_ onto the _@person_ value, and the [StatesAreLocations metaphor](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/metaphor/metaphor-schemas.grm#L104-109) maps an _@abstractState_ onto the _@location_ value.
+
+** Metaphorical RDs 
+
+These high-level _MetaphorSchemas_ can then be evoked by a [MetaphoricalRD](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/metaphor/metaphor-nominal.grm#L21-28), which is used in the [MetaphoricalNominal construction](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/metaphor/metaphor-nominal.grm#31-48). 
+
+Much of the ECG grammar has strong semantic constraints to prevent incorrect parses; the metaphors allow abstract or unusual nouns to match with these semantic constraints, and identifies the metaphor in the process. Consider the sentence:
+
+`the economy stumbled into the recession`
+
+Using the aforementioned _InstitutionAsPerson_ metaphor and the _StatesAreLocations_ metaphor, the following metaphors would be identified...
+
+`the economy[Institution-As-Person] stumbled into the recession[States-Are-Locations]`
+
+...and the sentence would parse successfully, just as it would in the non-metaphorical case:
+
+`the man stumbled into the room`
+
+** Modification
+
+We have also implemented a version of [metaphorical modification](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/metaphor/metaphor-modification.grm). In some ways, this works as the inverse of the _MetaphoricalRD_, and is still very much in development. Consider the following phrase:
+
+`the big idea`
+
+Using just the aforementioned _MetaphoricalRD_ approach, we would reconstrue the sentence as:
+
+`the big idea[Ideas-Are-Physical-Entities]`
+
+However, the Modification approach allows us to reconstrue source-domain Adjectives in terms of the target, which would identify the more salient _Importance is Size_ metaphor:
+
+`the big[Importance-Is-Size] idea`
