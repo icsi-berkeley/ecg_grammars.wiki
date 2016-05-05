@@ -2,6 +2,7 @@ _Contact: For questions, contact <seantrott@icsi.berkeley.edu>_
 
 * [Overview](#overview)
 * [Packages](#packages)
+    * [Nominal Constructions](#nominals)
     * [Properties](#properties)
     * [Copulas](#copulas)
     * [Intransitive Constructions](#intransitive-constructions)
@@ -14,6 +15,7 @@ _Contact: For questions, contact <seantrott@icsi.berkeley.edu>_
     * [Modals](#modals)
     * [Gerunds](#gerunds)
     * [Adjunct VPs](#adjunct-vp)
+    * [Serial VPs](#serial-vp)
 
 ***
 
@@ -24,6 +26,34 @@ This page describes the content and current state of the ["core" ECG grammar](ht
 # Packages
 
 One valuable tool of the ECG 2.0 Environment is the ability to "package" subsets of grammar - constructions and/or schemas - to build dependency structures, and import into other grammars as needed. This functions much like modules or packages in code. Furthermore, since a grammar's size affects the efficiency of the [ECG Analyzer](https://github.com/icsi-berkeley/framework_code/wiki/Core-Language-Modules#ecg-analyzer), it gives a grammar designer or system integrator more control over the content of the grammar. For example, in a domain involving motion and force application, metaphor and abstract concepts might not be relevant, but in a domain involving inference about economic policies and states ([Narayanan, 1997](http://www1.icsi.berkeley.edu/~snarayan/thesis.pdf)), both packages might be needed.
+
+## Nominal Constructions
+
+In ECG, [nominal constructions](https://github.com/icsi-berkeley/ecg_grammars/tree/master/core/nominal) (Nouns, NPs, Kernels, etc.) have a meaning of _RD_, or _ReferentDescriptor_. The _RD_ schema contains a number of roles, including:
+
+`givenness`  
+`ontological-category`  
+`number`  
+`gender`  
+`referent`  
+`bounding`  
+`extensions`  
+`scale`  
+`extras`  
+
+### RD Extras
+
+The _RD.extras_ role uses the _RDExtras_ schema, which itself contains several roles:
+
+`event`  
+`quantity`  
+`specificWh`  
+
+These roles are only filled if an utterances uses constructions that fill them, e.g. "his pushing the box", "2 boxes", or "which box". 
+
+### Extensions
+
+The _extensions_ role has not been fully explored, but is intended to allow Nominals to evoke a frame-based meaning, such as you might find in [FrameNet](https://framenet.icsi.berkeley.edu/fndrupal/). This is useful for Nominals with particularly rich or relevant semantics, such as "hammer", which is an _Instrument_, or "house", which is a _Container_ and an _Artifact_.
 
 ## Properties
 
