@@ -35,6 +35,16 @@ As well as the [NegatedCopula](https://github.com/icsi-berkeley/ecg_grammars/blo
 
 ...which marks the _ProcessFeatures.negated_ role to be _@yes_.
 
+## Intransitive Constructions
+
+The [intransitive package](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-intransitive.grm) defines the general [IntransitiveArgumentStructure construction](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-intransitive.grm#L10-21), as well as more specific constructions, such as [BareIntransitive](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-intransitive.grm#L24-28)...
+
+`he ran`  
+
+...and [ActiveMotionPath](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-intransitive.grm#35-55):
+
+`he ran into the room.`
+
 ## Transitive Constructions
 
 The active/passive transitive constructions are handled compositionally, both conceptually and constructionally (as described in [Dodge, 2010](http://digitalassets.lib.berkeley.edu/etd/ucb/text/Dodge_berkeley_0028E_10846.pdf)). 
@@ -99,3 +109,11 @@ The only source of potential confusion is that modals, as opposed to auxiliaries
 
 `He cannot push the box.`
 
+## Communication/Mental Verbs:
+
+We’ve also implemented a [_mental_ argument structure package](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-mental.grm), which uses the Communication and Thought schemas. Importantly, we added a “media” role to Communication. The argument structure varies from Intransitive to Ditransitive (and thus imports both of those packages), and the sentences we can analyze include:
+
+`John thought that the box was big.`  
+`John said that the box was big.`  
+`John told Mary that the box was big.`  
+`John told Mary a story.`  
