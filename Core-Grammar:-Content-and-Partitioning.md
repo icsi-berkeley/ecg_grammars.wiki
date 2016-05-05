@@ -24,7 +24,7 @@ _Contact: For questions, contact <seantrott@icsi.berkeley.edu>_
     * [Serial VPs](#serial-vp)
     * [Conditionals](#conditionals)
     * [Temporality](#temporality)
-    * [Metaphor](#Metaphor)
+    * [Metaphor](#metaphor)
 
 ***
 
