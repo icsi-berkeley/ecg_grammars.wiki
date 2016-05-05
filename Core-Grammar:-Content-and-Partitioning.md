@@ -15,6 +15,7 @@ _Contact: For questions, contact <seantrott@icsi.berkeley.edu>_
     * [Negation](#negation)
     * [Mental Argument Structure](#mental-argument-structure)
     * [Control Argument Structure](#control-argument-structure)
+    * [Explicit Causation](#explicit-causation)
     * [Catenatives](#catenatives)
     * [Auxiliaries](#auxiliaries)
     * [Modals](#modals)
