@@ -34,3 +34,25 @@ As well as the [NegatedCopula](https://github.com/icsi-berkeley/ecg_grammars/blo
 `{X} is NOT {Y}`
 
 ...which marks the _ProcessFeatures.negated_ role to be _@yes_.
+
+## Transitive Constructions
+
+The active/passive transitive constructions are handled compositionally, both conceptually and constructionally (as described in [Dodge, 2010](http://digitalassets.lib.berkeley.edu/etd/ucb/text/Dodge_berkeley_0028E_10846.pdf)). 
+
+### Neutral Transitive Constructions
+
+A set of ["neutral" transitive constructions](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-transitive.grm) defines the semantics and general argument bindings, such as a [Transitive-Perception construction](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-transitive.grm#L52-52). 
+
+All of these are _general_ constructions, meaning they aren't used for parsing, and thus don't affect the ECG Analyzer's efficiency. 
+
+Additionally, the "neutral" constructions can add optional or required valences, such as the _recipient_ in the transitive object-transfer construction:
+
+`John gave the ball to Sally.`
+
+### Active Transitive Constructions
+
+The [active transitive constructions](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-active-transitive.grm) are partitioned into the _active-transitives_ package. A general [ActiveTransitive construction](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-active-transitive.grm#L29-45) defines high-level bindings between arguments (e.g., the NP[Object] is "arg2").
+
+Then, more specific constructions subclass both this construction, and the "neutral" semantic construction, which allows the two poles to compose elegantly, as in [ActiveTransitivePerception](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-active-transitive.grm#L56-57).
+
+Currently, the active-transitives package has a nice range of semantic coverage:
