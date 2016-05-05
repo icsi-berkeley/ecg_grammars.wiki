@@ -331,3 +331,12 @@ These do introduce the general notion of attachment ambiguity, some of which can
 
 Another issue, for the instrument-PP, is constraining the instrument to be compatible with the action. This can be handled within the grammar, if “Instrument Nouns” are defined to be compatible with a certain set of actions. If necessary, this can be further resolved downstream, probably in the [Specializer](https://github.com/icsi-berkeley/framework_code/wiki/Core-Specializer#resolving-semantic-incompatibilities), since it’s domain-specific. Ideally, a system integrator could specify the appropriate relations between instruments and actions (and other types of relationships) in some sort of table, and the Specializer would then use this table for a compatibility check. (E.g., @hammer is a suitable @instrument for @building, etc.)
 
+## Serial VP
+
+The [Serial VP constructions](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/verbal/vp-serial.grm) allow the coordination of two VPs, and map them onto the _SerialProcess schema_, e.g.:
+
+`he did X and then did Y`     
+`he did X before doing Y`   
+`he did X after doing Y`  
+
+These constructions have been built compositionally, so that the individual conjunctions ("then", "before", "after") impose selectional constraints and also the semantic mappings of (X, Y) onto some temporal order. 
