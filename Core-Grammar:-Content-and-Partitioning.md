@@ -1,3 +1,5 @@
+_Contact: For questions, contact <seantrott@icsi.berkeley.edu>_
+
 * [Overview](#overview)
 * [Packages](#packages)
     * [Properties](#properties)
