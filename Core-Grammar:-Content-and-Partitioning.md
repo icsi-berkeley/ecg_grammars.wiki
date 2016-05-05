@@ -165,7 +165,7 @@ Currently, [this package](https://github.com/icsi-berkeley/ecg_grammars/blob/mas
 
 The [auxiliaries constructions](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/verbal/verb-auxiliaries.grm) are used heavily in conjunction with the _passive-transitives_ package. Importantly, auxiliaries have a meaning of _ProcessFeatures_. Thus, when an auxiliary combines with a verb or VP (which has a meaning of _Process_), the _Process.p-features_ role unifies with the auxiliary's meaning.
 
-Currently, there are conjugations for the "do" auxiliary, the "have" auxiliary, and the "be" auxiliary. 
+Currently, there are constructions for the "do" auxiliary, the "have" auxiliary, and the "be" auxiliary. These combine with verbs and VPs by subclassing the general [AuxPlusVerb construction](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/verbal/verb-auxiliaries.grm#L168-188).
 
 Examples:  
 `the box was not moving`   
@@ -175,5 +175,19 @@ Examples:
 `did the man push the box?`  
 `the man did (not) push the box`  
 `the man had been pushing the box`
+
+## Modals
+
+[Modals constructions](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/verbal/verb-modals.grm) are found in the _modals_ package. The bulk of the modal work is in the [ModalPlusVP](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/verbal/verb-modals.grm#L83-101) construction. The two modals we have encoded thus far are “can” and “will” (and their conjugations).
+
+Can:  
+`The man can push the box.`  
+`Could the man push the box?`
+
+Will:  
+`The man will push the box.`  
+`Will the man push the box?`  
+
+Modals have a meaning of _EventFeatures_. Unlike auxiliaries, which modify a _Process_, modals modify an _EventDescriptor_, and thus unify with the _EventDescriptor.e-features_ role. 
 
 
