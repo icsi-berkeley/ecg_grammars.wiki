@@ -161,3 +161,19 @@ Currently, [this package](https://github.com/icsi-berkeley/ecg_grammars/blob/mas
 `John wanted to push the box into the room.`  
 `John intended to give Mary the ball.`  
 
+## Auxiliaries 
+
+The [auxiliaries constructions](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/verbal/verb-auxiliaries.grm) are used heavily in conjunction with the _passive-transitives_ package. Importantly, auxiliaries have a meaning of _ProcessFeatures_. Thus, when an auxiliary combines with a verb or VP (which has a meaning of _Process_), the _Process.p-features_ role unifies with the auxiliary's meaning.
+
+Currently, there are conjugations for the "do" auxiliary, the "have" auxiliary, and the "be" auxiliary. 
+
+Examples:  
+`the box was not moving`   
+`the box was not being pushed`  
+`the box was being pushed by the man`  
+`the box was not pushed by the man`  
+`did the man push the box?`  
+`the man did (not) push the box`  
+`the man had been pushing the box`
+
+
