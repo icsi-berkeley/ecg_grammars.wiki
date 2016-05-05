@@ -15,6 +15,7 @@ _Contact: For questions, contact <seantrott@icsi.berkeley.edu>_
     * [Negation](#negation)
     * [Mental Argument Structure](#mental-argument-structure)
     * [Control Argument Structure](#control-argument-structure)
+    * [Catenatives](#catenatives)
     * [Auxiliaries](#auxiliaries)
     * [Modals](#modals)
     * [Gerunds](#gerunds)
@@ -300,6 +301,36 @@ Currently, [this package](https://github.com/icsi-berkeley/ecg_grammars/blob/mas
 `John tried moving.`  
 `John wanted to push the box into the room.`  
 `John intended to give Mary the ball.`  
+
+### Object Control
+
+See section on [explicit causation](#explicit-causation) below.
+
+## Explicit Causation
+
+Constructions for [explicit causation](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-explicit-causation.grm) are defined in the _explicit-causation_ package, and requires the _active-transitives_ and _gerunds_ package. Many of these can also be considered [object control](#object-control), but currently, we have packaged them as _explicit-causation_.
+
+These constructions were originally defined with the Agent/Event distinction in mind. We are still testing and improving them, since they are somewhat outdated, but they allow the analysis of sentences like:
+
+`he caused John to move`  
+`he prevented John from moving`  
+`he caused the crisis`  
+`the storm moved the block`  
+`his moving caused the crisis`  
+`the storm prevented John from moving`  
+
+**Note**: Our treatment of ForceDynamics is not complete, and likely requires more complex semantics (though the constructions are mostly implemented). 
+
+## Catenatives
+
+Our implementation of [catenatives in ECG](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-catenative.grm) is still in its early stages, but we have tested the implementation in the domain of _Perception_, and found that it works successfully. (See above for [control verbs](#control-argument-structure) and [explicit causation](#explicit-causation)). 
+
+The _catenatives_ package defines several high-level CatenativeVP cxns, with varying constraints on the verbform (Base vs. PresentParticiple) then subclasses compositionally with the active/passive transitive alternation, to allow the following utterances:
+
+`he saw the man run into the room`  
+`he saw the man running into the room`  
+`he was seen running into the room by the man`
+
 
 ## Auxiliaries 
 
