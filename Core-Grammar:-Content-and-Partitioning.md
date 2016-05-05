@@ -3,7 +3,7 @@ _Contact: For questions, contact <seantrott@icsi.berkeley.edu>_
 * [Overview](#overview)
 * [Packages](#packages)
     * [Nominal Constructions](#nominal-constructions)
-    * [Verbs and VP Constructions](#vp-constructions
+    * [Verbs and VP Constructions](#vp-constructions)
     * [Properties](#properties)
     * [Copulas](#copulas)
     * [Intransitive Constructions](#intransitive-constructions)
