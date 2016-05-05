@@ -352,7 +352,7 @@ Temporal-PP (binds to duration/telicity in _EventFeatures_):
 Accompaniment-PP (action is performed with Y):  
 `did X with Y `
 
-Instrument-PP(using Y):  
+Instrument-PP (using Y):  
 `did X with Y`
 
 Locative-VP (binds to _place_ role in _EventFeatures_):   
