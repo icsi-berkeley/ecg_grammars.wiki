@@ -55,7 +55,7 @@ The [active transitive constructions](https://github.com/icsi-berkeley/ecg_gramm
 
 Then, more specific constructions subclass both this construction, and the "neutral" semantic construction, which allows the two poles to compose elegantly, as in [ActiveTransitivePerception](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-active-transitive.grm#L56-57).
 
-Currently, the active-transitives package has a nice range of semantic coverage:
+Currently, the active-transitives package has a nice range of semantic coverage:  
 `he saw the box`   
 `he weighed the box`  
 `he entered the room`  
@@ -72,7 +72,7 @@ The [passive transitive constructions](https://github.com/icsi-berkeley/ecg_gram
 
 The [general PassiveTransitive construction](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-passive-transitive.grm#L22-39) defines the high-level bindings between grammatical constituents and arguments. Then, specific constructions, like [PassiveTransitivePerception](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-passive-transitive.grm#51-52), compose the "neutral" semantic construction with the high-level grammatical construction.
 
-Includes:
+Includes:  
 `the box was seen by the man`  
 `the box was painted (by the man)`  
 `the box was moved (by the man)`  
@@ -80,3 +80,22 @@ Includes:
 `the house was built (by the man)`  
 `the box was picked up (by the man)`  
 `the box was given to him (by the man)`  
+
+### High-level Transitive Constructions
+
+We are also experimenting with [high-level transitive constructions](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-transitiveTest.grm), which wouldn't require different argument structure constructions for each semantic domain. Instead, the high-level construction has a meaning of _TransitiveAction_, and verbs (such as _build_), have meanings (such as _Creation_) that inherit from _TransitiveAction_. This reduces the proliferation of argument structure constructions, and the schema inheritance allows the role bindings to propagate correctly. 
+
+These are contained in the _transitiveTest_ package.
+
+## Negation
+
+In general, negation is usually encoded in p-features, unless it’s clearly negating some other schema, e.g. Modification (“the not red box”). By relegating negation to be a binary value (yes or no) in p-features, we suggest that the real “meaning” of the negation is application-dependent and will emerge in the simulation/solver. In many cases, the grammar/language has no way of determining the scope of the negation, particularly in auxiliary negation:
+
+`He did not run to the store.`  
+
+Without an idea of the phonetic stresses on the sentence, it is unclear which aspect is being negated. Thus, more context is required to determine the actual meaning. By widening the scope to p-features, we avoid over-specifying the meaning in the SemSpec, and allow the Problem Solver to determine the meaning.
+
+The only source of potential confusion is that modals, as opposed to auxiliaries, place the negation constraint on EventFeatures instead of ProcessFeatures, since modals modify EventFeatures instead:
+
+`He cannot push the box.`
+
