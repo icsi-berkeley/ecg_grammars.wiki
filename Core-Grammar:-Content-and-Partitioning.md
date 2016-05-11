@@ -12,6 +12,7 @@ _Contact: For questions, contact <seantrott@icsi.berkeley.edu>_
     * [Intransitive Constructions](#intransitive-constructions)
     * [Transitive Constructions](#transitive-constructions)
     * [Ditransitive constructions](#ditransitive-constructions)
+    * [Change](#Change)
     * [Negation](#negation)
     * [Mental Argument Structure](#mental-argument-structure)
     * [Control Argument Structure](#control-argument-structure)
@@ -191,6 +192,8 @@ As well as the [NegatedCopula](https://github.com/icsi-berkeley/ecg_grammars/blo
 
 ...which marks the _ProcessFeatures.negated_ role to be _@yes_.
 
+This uses the `Stasis` schema, which includes a `protagonist` and some `state`. Depending on the predication, the `state` can be mapped onto a type of `Modification`, `TrajectorLandmark`, or more.
+
 ## Intransitive Constructions
 
 The [intransitive package](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-intransitive.grm) defines the general [IntransitiveArgumentStructure construction](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-intransitive.grm#L10-21), as well as more specific constructions, such as [BareIntransitive](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-intransitive.grm#L24-28)...
@@ -271,6 +274,28 @@ Finally, there is a “Creation” ditransitive construction, which maps the NP1
 `He built Mary the house.`
 
 For this last one, it’s possible we want to use a similar construction as the “cause_motion” ditransitive, but it’s not clear that an actual Object Transfer takes place.
+
+## Change
+
+The [change module](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-change.grm), found in the _change_ package, is still in development, but uses a general `Change` schema. The `Change` schema resembles the `Stasis` schema (above), but it also includes `finalValue` and `initialValue` roles. 
+
+There are two sub-schemas of `Change`: `StateChange`, which suggests a qualitative change in some discrete property (e.g., _the box became red_), and `ScaleChange`, which suggests a quantitative or scalar change in a continuous property (e.g., _the box grew bigger_). Examples:
+
+`the box became red`  
+`the man grew (bigger)`  
+`the box changed into a block`  
+
+There is also a representation for `CauseChange` (which inherits from `CausalTransitiveAction`), in which some agent induces a change within a patient. This maps `Change` onto the `affectedProcess` role. Examples:
+
+`the man changed the box to a block`  
+`the man changed the box (from blue) to red`  
+`the man made the box bigger`  
+`the man painted the house blue`  
+
+**Become**: We have, for the time being, lumped _become_ under the umbrella of `Change`. However, it is also usually categorized as a copula, so this requires further reconciliation. 
+
+**Note**: As mentioned above, this package is still in development. The role names (`finalValue`, `initialValue`) are not finalized, and neither are the type-constraints on the `state` role (`PropertyModifier`, `ScalarModifier`). 
+
 
 ## Negation
 
