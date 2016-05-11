@@ -12,7 +12,7 @@ _Contact: For questions, contact <seantrott@icsi.berkeley.edu>_
     * [Intransitive Constructions](#intransitive-constructions)
     * [Transitive Constructions](#transitive-constructions)
     * [Ditransitive constructions](#ditransitive-constructions)
-    * [Change](#Change)
+    * [Change](#change)
     * [Negation](#negation)
     * [Mental Argument Structure](#mental-argument-structure)
     * [Control Argument Structure](#control-argument-structure)
