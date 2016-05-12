@@ -23,6 +23,7 @@ _Contact: For questions, contact <seantrott@icsi.berkeley.edu>_
     * [Gerunds](#gerunds)
     * [Adjunct VPs](#adjunct-vp)
     * [Serial VPs](#serial-vp)
+    * [Particles](#particles)
     * [Conditionals](#conditionals)
     * [Temporality](#temporality)
     * [Metaphor](#metaphor)
@@ -431,6 +432,18 @@ The [Serial VP constructions](https://github.com/icsi-berkeley/ecg_grammars/blob
 `he did X after doing Y`  
 
 These constructions have been built compositionally, so that the individual conjunctions ("then", "before", "after") impose selectional constraints and also the semantic mappings of (X, Y) onto some temporal order. 
+
+## Particles
+
+The core ECG grammar handles [particles](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/verbal/verb-particles.grm) with the _particles_ package. The development here has been somewhat limited, but particles are treated, as suggested in [Huddleston and Pullum](http://www.cambridge.org/us/academic/subjects/languages-linguistics/grammar-and-syntax/cambridge-grammar-english-language?format=HB), as intransitive prepositions. 
+
+Particles are unique in that they can appear between a transitive verb and its NP complement (Huddleston & Pullum, 2002), such as:
+
+`she brought down the bed` 
+
+We define a `VerbPlusParticle` construction, which positions a particle directly after a verb. The "value" of the particle is incorporated into the `particle` role in `ProcessFeatures`.
+
+**Multi-words**: Particles are also related to the problem of multi-word expressions, such as verbs like `carry out`, `take off`, and `pick up`. Thus far, we have handled these verbs as specific phrasal constructions, but much more work is needed. (See [here](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/verbal/verb-multiword.grm) for an attempt to define multi-word expressions for the verb+particle phrase "pick up".)
 
 ## Conditionals
 
