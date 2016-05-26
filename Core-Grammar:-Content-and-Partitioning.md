@@ -27,6 +27,7 @@ _Contact: For questions, contact <seantrott@icsi.berkeley.edu>_
     * [Conditionals](#conditionals)
     * [Temporality](#temporality)
     * [Metaphor](#metaphor)
+    * [Indirect Speech Acts](#indirect-speech-acts)
 
 ***
 
@@ -517,3 +518,11 @@ However, the Modification approach allows us to reconstrue source-domain Adjecti
 **Events**
 
 There has also been some experimentation with metaphorical events, but we have not developed anything concrete yet. Usually, the verb or "Process" is from the source domain, so it works fine to simply reconstrue an `NP[Object]` or `NP[Subject]` metaphorically, but this issue does merit additional consideration. 
+
+## Indirect Speech Acts
+
+ECG "core" also has a (limited) treatment of indirect speech acts - specifically, those of the form:
+
+`could/would X do Y?`
+
+The [package "indirect"](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/sentence/sentence-indirectSpeech.grm) defines a construction that reconstrues Y/N questions of this modal form to imperative commands, and marks the `self.m.speechAct` role with a value of `@indirect`. Thus, two SemSpecs are generated -- an indirect command, and a yes/no question. 
