@@ -7,7 +7,7 @@ _Contact: For questions, contact <seantrott@icsi.berkeley.edu>_
     * [Verbs and VP Constructions](#vp-constructions)
     * [Modification](#modification)
     * [Prepositional Phrases](#prepositional-phrases)
-* [Specific Phenomena](#specific-phenomena)
+* [Packages for Specific Phenomena](#packages-for-specific-phenomena)
     * [Copulas](#copulas)
     * [Intransitive Constructions](#intransitive-constructions)
     * [Transitive Constructions](#transitive-constructions)
@@ -83,7 +83,7 @@ A major development in the ECG 2.0 Environment is the introduction of types and 
 
 ... and more. 
 
-**LINK TO PAGE ABOUT TOKENS???**
+Tokens can be added to the grammar with the [Token Tool](https://github.com/icsi-berkeley/ecg_workbench_release/wiki/Token-Tool).
 
 ## VP Constructions
 
@@ -178,7 +178,7 @@ Other PPs we have defined include an _InstrumentPP_, _AccompanimentPP_, and _Tem
 
 Often, the [prepositions](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/prepositions/prep.grm) provide many of the semantic bindings. For example, both "from" and "through" evoke the _SPG_ schema, but they bind the _landmark_ role to the _source_ and _path_ roles, respectively.
 
-# Specific Phenomena 
+# Packages for Specific Phenomena 
 
 ## Copulas
 
