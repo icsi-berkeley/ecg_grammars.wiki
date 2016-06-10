@@ -169,6 +169,7 @@ This is the likelihood of an arbitrary constituent being omitted from a construc
 ### DEBUG 
 
 This field should be set to a Boolean (either TRUE or FALSE). By default, this is set to FALSE. If it is set to TRUE, the Analyzer prints out the steps it takes during the parsing process (on the “Console” view in the ECG Workbench, or on Terminal/Command Prompt if you’re running from the command line). The user can review these steps to see why a certain sentence did not parse. The debugger prints out each “lexical state” created during the parsing process.
+
 ### ANALYZE_IN_CONTEXT
 
 This field should be set to a Boolean (either TRUE or FALSE). If it is set to TRUE, the Analyzer attempts to use a contextual model to develop a parse (this allows unification of certain elements in the broader discourse, such as pronouns with antecedents). This is from Eva Mok’s work on contextual bootstrapping. Currently, the Analyzer does not correctly incorporate the “Analysis in Context” code – it results in an error – so this field should be set to FALSE. We handle referent resolution down the line, in the specializer, rather than the Analyzer.
