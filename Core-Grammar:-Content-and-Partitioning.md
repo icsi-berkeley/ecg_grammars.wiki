@@ -56,7 +56,9 @@ PACKAGE_NAME ::==
 ;
 ```
 
-This means that any constructions or schemas in the "core" or "universal-schemas" package will be active, and that any packages explicitly imported by "core" or "universal-schemas" will also be imported in the grammar (and any packages imported by those, etc.): the packaging system has a "chaining" analogous to that found in code packaging dependencies. 
+This means that any constructions or schemas in the "core" or "universal-schemas" package will be active, and that any packages explicitly imported by "core" or "universal-schemas" will also be imported in the grammar (and any packages imported by those, etc.): the packaging system has a "chaining" analogous to that found in code packaging dependencies.
+
+See more documentation on the [prefs file here](https://github.com/icsi-berkeley/ecg_grammars/wiki/Preferences-File). 
 
 # High-level Phenomena 
 
