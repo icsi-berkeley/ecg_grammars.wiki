@@ -1,3 +1,7 @@
+author: <seantrott@icsi.berkeley.edu>
+
+***
+
 This documentation is intended to give an overview of the role of the preferences file (.prefs) for the ECG Grammar. Most generally, the preferences file contains a list of declarations, which are used in setting up and creating the grammar object; this grammar object is then used to analyze input sentences. The overview will discuss each declaration currently required by the preferences file.
 
 The documentation will discuss the entire preferences file, but the most notable changes involve the package system (PACKAGE_NAME, IMPORT_PATHS), the morphological processing addition (MORPHOLOGY_PATH, TABLE_PATH), a mapping between language and application ontologies (MAPPING_PATH), and the type/token system (TOKEN_PATH).
