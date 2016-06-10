@@ -1,4 +1,4 @@
-author: <seantrott@icsi.berkeley.edu>
+contact: <seantrott@icsi.berkeley.edu>
 
 ***
 
