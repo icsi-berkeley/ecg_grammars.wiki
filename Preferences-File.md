@@ -21,7 +21,7 @@ This system differs from the previous approach, in which all of the grammar file
 
 A sample setting for this field is:
 
-``
+```
 IMPORT_PATHS ::==
             ./compRobots
             ./core
