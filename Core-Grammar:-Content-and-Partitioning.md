@@ -60,7 +60,7 @@ This means that any constructions or schemas in the "core" or "universal-schemas
 
 See more documentation on the [prefs file here](https://github.com/icsi-berkeley/ecg_grammars/wiki/Preferences-File). 
 
-# High-level Phenomena 
+# Basic Phenomena 
 
 ## Nominal Constructions
 
