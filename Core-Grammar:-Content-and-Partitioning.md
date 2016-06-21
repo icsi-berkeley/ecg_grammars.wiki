@@ -201,6 +201,8 @@ Often, the [prepositions](https://github.com/icsi-berkeley/ecg_grammars/blob/mas
 
 # Packages for Specific Phenomena 
 
+There are many packages in the grammar. We find it helpful to use a "main" file, such as [argstruct-packages](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-packages.grm) to govern which packages are active.
+
 ## Copulas
 
 In general, the [copulas package](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/argument_structure/argstruct-copula.grm) allows the ECG Analyzer to parse sentences involving a copula and some predication of a subject, e.g.:
