@@ -29,7 +29,9 @@ _Contact: For questions, contact <seantrott@icsi.berkeley.edu>_
     * [Metaphor](#metaphor)
     * [Indirect Speech Acts](#indirect-speech-acts)
 * [Uncovered Phenomena](#uncovered-phenomena)
-
+    * [Pleonastic Pronouns](#pleonastic-pronouns)
+    * [Concealed Passives](#concealed-passives)
+    * [Discourse](#discourse)
 ***
 
 # Overview
