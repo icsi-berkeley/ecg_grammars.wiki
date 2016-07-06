@@ -28,6 +28,7 @@ _Contact: For questions, contact <seantrott@icsi.berkeley.edu>_
     * [Temporality](#temporality)
     * [Metaphor](#metaphor)
     * [Indirect Speech Acts](#indirect-speech-acts)
+* [Uncovered Phenomena](#uncovered-phenomena)
 
 ***
 
@@ -549,3 +550,33 @@ ECG "core" also has a (limited) treatment of indirect speech acts - specifically
 `could/would X do Y?`
 
 The [package "indirect"](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/sentence/sentence-indirectSpeech.grm) defines a construction that reconstrues Y/N questions of this modal form to imperative commands, and marks the `self.m.speechAct` role with a value of `@indirect`. Thus, two SemSpecs are generated -- an indirect command, and a yes/no question. 
+
+# Uncovered Phenomena
+
+There are also grammatical and semantic phenomena that aren't covered in the current "core" grammar. Some of these are constructional peculiarities - e.g. a particular form of nominal apposition - but others are richer domains of grammar. Below is a list of the main phenomena not covered by the core grammar:
+
+## Pleonastic Pronouns
+
+A pleonastic or "dummy" pronoun is one used for syntax without explicit meaning. This frequently occurs with the pronoun "it", such as:
+
+`It is obvious that the company is dysfunctional.`
+
+"It" has no obvious antecedent. This is also used in the "weather" case, though there is some disagreement about whether the use there is truly pleonastic:
+
+`It is raining today`.
+
+Dummy pronouns can also be used in conjunction with other phenomena discussed above, such as raising:
+
+`It seems that John loves coffee."
+
+Related is the "there-construction", discussed extensively in Case study 3 in "Women, Fire, and Dangerous Things" (Lakoff).
+
+## Concealed Passives
+
+Passives usually take the past participle voicing, and are handled quite extensively in the "core" grammar. However, the core grammar does not handle concealed passives, which usually involve the verb "need":
+
+`the house needs painting`
+
+## Discourse
+
+There is some treatment of discourse in the grammar with the DiscourseElement schema, used by the `Utterance` construction, as well as ontological pointers by pronouns (`@antecedent`). Theoretically, construction grammar could be used for discourse as well. Work has been done on this, but not in ECG. Pragmatically, it seems that _every_ construction in ECG ought to be somehow linked to a broader set of discourse knowledge, since all utterances (fragments or not) are part of a discourse. A serious treatment would perhaps involve the development of a Discourse Analyzer, which could link information in disparate SemSpecs.
