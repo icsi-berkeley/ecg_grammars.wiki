@@ -28,6 +28,7 @@ _Contact: For questions, contact <seantrott@icsi.berkeley.edu>_
     * [Temporality](#temporality)
     * [Metaphor](#metaphor)
     * [Indirect Speech Acts](#indirect-speech-acts)
+    * [Relative Clauses](#relative-clauses)
 * [Uncovered Phenomena](#uncovered-phenomena)
     * [Pleonastic Pronouns](#pleonastic-pronouns)
     * [Concealed Passives](#concealed-passives)
@@ -553,6 +554,14 @@ ECG "core" also has a (limited) treatment of indirect speech acts - specifically
 `could/would X do Y?`
 
 The [package "indirect"](https://github.com/icsi-berkeley/ecg_grammars/blob/master/core/sentence/sentence-indirectSpeech.grm) defines a construction that reconstrues Y/N questions of this modal form to imperative commands, and marks the `self.m.speechAct` role with a value of `@indirect`. Thus, two SemSpecs are generated -- an indirect command, and a yes/no question. 
+
+## Relative Clauses
+
+Relative clauses, such as `that pushed the box` in `the man that pushed the box`, do have a treatment in the "core" grammar. A simple construction can be found in the `relative-clause` package, which also includes several constructions for the phenomenon of [apposition](https://en.wikipedia.org/wiki/Apposition). 
+
+The embedded VP is bound to the `RD.extras.description` role:
+
+`the man that pushed the box ran into the room.`
 
 # Uncovered Phenomena
 
