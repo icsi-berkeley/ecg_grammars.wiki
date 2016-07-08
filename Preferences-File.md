@@ -9,6 +9,12 @@ The documentation will discuss the entire preferences file, but the most notable
 
 ***
 
+## Editing the Preferences File
+
+You can edit the preferences file with your editor of choice, but you can also open it directly in the Workbench. Once you've opened a grammar, find the .prefs file n the "Grammar Explorer" window (usually at the bottom, once you've expanded the name of the project). Right-click the file and select _Open With --> Text Editor_. This will open it up in the multi-page text editor that the grammar files open up in.
+
+***
+
 ## Grammar Extensions
 
 The “GRAMMAR_EXTENSIONS” field specifies the allowed filename extensions for grammar files. By default, this is set to “grm” (for “grammar”), as in: “nominal.grm”. When the Grammar Reader scans the contents of a folder for files containing constructions or schemas, it filters its search to files with the proper extension; thus, if this field is set to “grm”, the reader will only investigate files with the extension “grm”. This is why it is important to give all grammar files the right file extension.
